@@ -3,17 +3,14 @@
 </p>
 
 # Groovomatic for MPC Sample (running Melodee OS)
-Groovomatic is a 60s/70s music visualizer for the **MPC Sample**, running under [Melodee](https://github.com/keremimo/melodee-sample) as a CLAP effect.
+Groovomatic is a 60s/70s inspired music visualizer for the **MPC Sample**, running under [Melodee](https://github.com/keremimo/melodee-sample) as a CLAP effect.
 
 It has three scenes that move with your music. Turn the encoder and they slowly melt into each other, with some weird shapes in between, or let them morph on their own. Your sound passes through untouched.
 
-| Target | Flower | Blobs |
-|---|---|---|
 | <img width="1280" height="872" alt="Target: concentric rings in orange, yellow, red, green and brown on cream" src="images/target.png"> | <img width="1280" height="872" alt="Flower: nested star-like petals in pink, purple, teal, yellow and orange" src="images/flower.png"> | <img width="1280" height="872" alt="Blobs: a wavy grid of rounded shapes in orange, dark red, purple and cream" src="images/op-blobs.png"> |
-
-| Between Target and Flower | Between Flower and Blobs | Between Blobs and Target |
 |---|---|---|
 | <img width="1280" height="872" alt="Halfway between Target and Flower: soft wavy rings in red, orange, yellow and navy" src="images/target-flower.png"> | <img width="1280" height="872" alt="Halfway between Flower and Blobs: a black and white flower surrounded by blobs" src="images/flower-op-blobs.png"> | <img width="1280" height="872" alt="Halfway between Blobs and Target: large liquid shapes in green, cream, orange and brown" src="images/op-blobs-target.png"> |
+
 
 ### What you need
 - [Melodee 0.17.1](https://github.com/keremimo/melodee-sample/releases) or newer
